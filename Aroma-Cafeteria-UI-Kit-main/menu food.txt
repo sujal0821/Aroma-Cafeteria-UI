@@ -1,0 +1,828 @@
+{
+  "menu": {
+    "soup": [
+      {
+        "name": "Vegetable Manchow / Hot & Sour",
+        "price": 60.00
+      },
+      {
+        "name": "Vegetable Clear Soup",
+        "price": 60.00
+      },
+      {
+        "name": "Lemon Coriander Soup",
+        "price": 60.00
+      },
+      {
+        "name": "Chi.Manchow / Chi. Hot & Sour Soup",
+        "price": 80.00
+      }
+    ],
+    "starters_main_course": [
+      {
+        "name": "Vegetable Manchurian",
+        "price": 120.00
+      },
+      {
+        "name": "Vegetable Chilly Dry / Gravy",
+        "price": 120.00
+      },
+      {
+        "name": "Paneer 65",
+        "price": 150.00
+      },
+      {
+        "name": "Paneer Chilly Gravy/Dry",
+        "price": 140.00
+      },
+      {
+        "name": "Mushroom Manchurian / Mushroom Chilly / Baby Corn Chilly",
+        "price": 150.00
+      },
+      {
+        "name": "Chicken Oil Kabab(6 pieces)",
+        "price": 160.00
+      },
+      {
+        "name": "Chicken Lollypop Schezwan Dry",
+        "price": 180.00
+      },
+      {
+        "name": "Chicken 65",
+        "price": 150.00
+      },
+      {
+        "name": "Chicken Lollypop (6 pieces)",
+        "price": 160.00
+      },
+      {
+        "name": "Chicken Manchurian / Chilli / Crispy Dry/Gravy",
+        "price": 160.00
+      }
+    ],
+    "delight_south_indian_snacks": [
+      {
+        "name": "Idli",
+        "price": 40.00
+      },
+      {
+        "name": "Sada Dosa",
+        "price": 50.00
+      },
+      {
+        "name": "Ghee Sada Dosa",
+        "price": 70.00
+      },
+      {
+        "name": "Masala Dosa",
+        "price": 60.00
+      },
+      {
+        "name": "Onion / Tomato / Masala Uttapam / Mysore Sada Dosa",
+        "price": 60.00
+      },
+      {
+        "name": "Mysore Masala Dosa / Rava Sada Dosa",
+        "price": 70.00
+      },
+      {
+        "name": "Ghee Masala Dosa / Rava Masala Dosa",
+        "price": 80.00
+      }
+    ],
+    "indian_veg_non_veg_main_course": [
+      {
+        "name": "Chicken Masala 4 Pieces",
+        "price": 170.00
+      },
+      {
+        "name": "Chicken Sukka",
+        "price": 170.00
+      },
+      {
+        "name": "Chicken Handi / Kadai",
+        "price": 180.00
+      },
+      {
+        "name": "Chicken Kolhapuri",
+        "price": 180.00
+      },
+      {
+        "name": "Chicken Tikka Masala",
+        "price": 200.00
+      },
+      {
+        "name": "Chicken Butter Masala 4 Pieces",
+        "price": 220.00
+      },
+      {
+        "name": "Egg Masala",
+        "price": 90.00
+      },
+      {
+        "name": "Dal Fry",
+        "price": 80.00
+      },
+      {
+        "name": "Dal Tadka",
+        "price": 90.00
+      },
+      {
+        "name": "Mix Veg",
+        "price": 90.00
+      },
+      {
+        "name": "Veg Kadai / Handi",
+        "price": 100.00
+      },
+      {
+        "name": "Baby Corn& Mushroom Masala",
+        "price": 130.00
+      },
+      {
+        "name": "Paneer Masala",
+        "price": 150.00
+      },
+      {
+        "name": "Paneer Butter Masala /Tikka Masala",
+        "price": 170.00
+      },
+      {
+        "name": "Paneer Handi / Kadai",
+        "price": 170.00
+      },
+      {
+        "name": "Mushroom Handi / Kadai",
+        "price": 160.00
+      },
+      {
+        "name": "Green Peas Masala/Aloo Matar Masala",
+        "price": 100.00
+      },
+      {
+        "name": "Aloo Jeera",
+        "price": 90.00
+      },
+      {
+        "name":Unstructured("Mushroom Masala"),
+        "price": 140.00
+      }
+    ],
+    "rice_and_biryani": [
+      {
+        "name": "Steamed Basmati Rice",
+        "price": 60.00
+      },
+      {
+        "name": "Curd Rice",
+        "price": 60.00
+      },
+      {
+        "name": "Jeera Rice",
+        "price": 75.00
+      },
+      {
+        "name": "Dal Khichdi",
+        "price": 80.00
+      },
+      {
+        "name": "Dal Khichdi Tadka",
+        "price": 90.00
+      },
+      {
+        "name": "Veg Pulao",
+        "price": 100.00
+      },
+      {
+        "name": "Paneer Pulao",
+        "price": 120.00
+      },
+      {
+        "name": "Green Peas Pulao",
+        "price": 110.00
+      },
+      {
+        "name": "Paneer Biryani",
+        "price": 170.00
+      },
+      {
+        "name": "Veg Biryani",
+        "price": 150.00
+      },
+      {
+        "name": "Egg Biryani",
+        "price": 160.00
+      },
+      {
+        "name": "Chicken Tikka Biryani",
+        "price": 200.00
+      },
+      {
+        "name": "Chicken Biryani",
+        "price": 180.00
+      }
+    ],
+    "egg_preparations": [
+      {
+        "name": "Boiled Egg",
+        "price": 12.00
+      },
+      {
+        "name": "Egg Omlet / Egg Bhurji / Half Fry Eggs",
+        "price": 60.00
+      },
+      {
+        "name": "Egg Bhurji with Pav / Bread",
+        "price": 70.00
+      },
+      {
+        "name": "Masala Omelette Pav / Bread",
+        "price": 70.00
+      }
+    ],
+    "tandoori_starters": [
+      {
+        "name": "Mushroom Tikka",
+        "price": 140.00
+      },
+      {
+        "name": "Paneer Tikka",
+        "price": 160.00
+      },
+      {
+        "name": "Paneer Afghani Tikka",
+        "price": 160.00
+      },
+      {
+        "name": "Paneer Kali Mirch Tikka",
+        "price": 160.00
+      },
+      {
+        "name": "Chicken Tikka",
+        "price": 160.00
+      },
+      {
+        "name": "Chicken Lasooni Kabab",
+        "price": 170.00
+      },
+      {
+        "name": "Chicken Pahadi Kabab",
+        "price": 180.00
+      },
+      {
+        "name": "Chicken Malai Tikka",
+        "price": 190.00
+      },
+      {
+        "name": "Tandoori Lollypop",
+        "price": 180.00
+      }
+    ],
+    "raita_and_papad": [
+      {
+        "name": "Vegetable Raita",
+        "price": 60.00
+      },
+      {
+        "name": "Plain Curd",
+        "price": 50.00
+      },
+      {
+        "name": "Roasted Papad",
+        "price": 20.00
+      },
+      {
+        "name": "Fry Papad",
+        "price": 30.00
+      },
+      {
+        "name": "Masala Papad",
+        "price": 40.00
+      }
+    ]
+  }
+}
+
+{
+  "menu": {
+    "between_the_breads": [
+      {
+        "name": "Bread Butter",
+        "price": 40.00
+      },
+      {
+        "name": "Toast Butter",
+        "price": 45.00
+      },
+      {
+        "name": "Plain Veg Sandwich",
+        "price": 50.00
+      },
+      {
+        "name": "Jam Butter Toast",
+        "price": 50.00
+      },
+      {
+        "name": "Veg Cheese Grilled Sandwich",
+        "price": 90.00
+      },
+      {
+        "name": "Tangy Paneer Sandwich / Spinach & Corn Sandwich",
+        "price": 130.00
+      },
+      {
+        "name": "Grilled Chicken Sandwich",
+        "price": 160.00
+      }
+    ],
+    "bakery": [
+      {
+        "name": "Farmhouse Puff",
+        "price": 30.00
+      },
+      {
+        "name": "Paneer Puff",
+        "price": 45.00
+      },
+      {
+        "name": "Chicken Puff",
+        "price": 45.00
+      },
+      {
+        "name": "Egg Puff",
+        "price": 30.00
+      },
+      {
+        "name": "Pocket Pizza / Hot Roll",
+        "price": 55.00
+      },
+      {
+        "name": "Paneer Bun",
+        "price": 45.00
+      },
+      {
+        "name": "Paneer Kabab Roll",
+        "price": 75.00
+      },
+      {
+        "name": "Paneer Roll",
+        "price": 65.00
+      }
+    ],
+    "muffins_and_donuts": [
+      {
+        "name": "Choco Chips Muffins",
+        "price": 55.00
+      },
+      {
+        "name": "Blueberry Muffins",
+        "price": 65.00
+      },
+      {
+        "name": "Chocolate Donut",
+        "price": 55.00
+      },
+      {
+        "name": "Choco Chip Donut",
+        "price": 65.00
+      },
+      {
+        "name": "Fruit Cake / Plum Cake",
+        "price": 25.00
+      }
+    ],
+    "brownie": [
+      {
+        "name": "Walnut Chocolate Brownie",
+        "price": 90.00
+      },
+      {
+        "name": "Choco Chips Brownie",
+        "price": 80.00
+      },
+      {
+        "name": "Black Forest/ Pineapple/ Chocolate",
+        "price": 60.00
+      },
+      {
+        "name": "Choco Chips",
+        "price": 70.00
+      },
+      {
+        "name": "Blueberry Cheese Cake",
+        "price": 100.00
+      }
+    ],
+    "cake_for_celebration": [
+      {
+        "name": "Dutch Truffle Cake",
+        "price": 450.00
+      },
+      {
+        "name": "Black Forest Cake",
+        "price": 450.00
+      },
+      {
+        "name": "Pineapple Cake 1/2 Kg",
+        "price": 450.00
+      },
+      {
+        "name": "Dutch Truffle Cake",
+        "price": 800.00
+      },
+      {
+        "name": "Black Forest Cake",
+        "price": 800.00
+      },
+      {
+        "name": "Pineapple Cake 1 Kg",
+        "price": 800.00
+      }
+    ],
+    "blended_and_squeezed_beverages": [
+      {
+        "name": "Sweet Lime Juice",
+        "price": 40.00
+      },
+      {
+        "name": "Orange / Mousami / Pineapple / Muskmelon Juice",
+        "price": 80.00
+      },
+      {
+        "name": "Carrot Juice / Watermelon Juice",
+        "price": 75.00
+      },
+      {
+        "name": "Pomegranate Juice",
+        "price": 170.00
+      },
+      {
+        "name": "Mix Fruit Juice",
+        "price": 170.00
+      },
+      {
+        "name": "Abc Juice (Apple Beetroot & Carrot)",
+        "price": 110.00
+      },
+      {
+        "name": "Fresh Cut Fruits",
+        "price": 90.00
+      }
+    ],
+    "mocktails": [
+      {
+        "name": "Mojito",
+        "price": 90.00
+      },
+      {
+        "name": "Blue Heaven",
+        "price": 95.00
+      }
+    ],
+    "milkshakes": [
+      {
+        "name": "Chocolate Milkshake",
+        "price": 70.00
+      },
+      {
+        "name": "Apple / Chiku / Banana / Strawberry Milkshake",
+        "price": 80.00
+      },
+      {
+        "name": "Papaya Milkshake",
+        "price": 80.00
+      },
+      {
+        "name": "Mango Milkshake",
+        "price": 80.00
+      }
+    ],
+    "lassi": [
+      {
+        "name": "Butter Milk",
+        "price": 20.00
+      },
+      {
+        "name": "Sweet Lassi",
+        "price": 60.00
+      },
+      {
+        "name": "Strawberry Lassi / Mango Lassi",
+        "price": 70.00
+      }
+    ],
+    "hot_beverages": [
+      {
+        "name": "Tea",
+        "price": 10.00
+      },
+      {
+        "name": "Masala Tea / Green Tea",
+        "price": 15.00
+      },
+      {
+        "name": "Filter Coffee",
+        "price": 15.00
+      },
+      {
+        "name": "Hot Badam Milk",
+        "price": 50.00
+      },
+      {
+        "name": "Cold Coffee / Hot Chocolate",
+        "price": 60.00
+      },
+      {
+        "name": "Cold Coffee with Ice Cream",
+        "price": 75.00
+      }
+    ]
+  }
+}
+
+{
+  "menu": {
+    "roti_and_naan": [
+      {
+        "name": "Tandoori Roti",
+        "price": 20.00
+      },
+      {
+        "name": "Tandoori Butter Roti",
+        "price": 25.00
+      },
+      {
+        "name": "Naan",
+        "price": 30.00
+      },
+      {
+        "name": "Butter Naan / Garlic Naan",
+        "price": 35.00
+      },
+      {
+        "name": "Paneer Kulcha",
+        "price": 65.00
+      },
+      {
+        "name": "Aloo Paratha",
+        "price": 45.00
+      },
+      {
+        "name": "Paneer Paratha",
+        "price": 55.00
+      },
+      {
+        "name": "Lachedar Paratha",
+        "price": 35.00
+      },
+      {
+        "name": "Stuffed Paratha",
+        "price": 65.00
+      }
+    ],
+    "arabian": [
+      {
+        "name": "Falafel Shawarma",
+        "price": 110.00
+      },
+      {
+        "name": "Chicken Shawarma",
+        "price": 120.00
+      },
+      {
+        "name": "Chicken & Cheese Shawarma",
+        "price": 130.00
+      },
+      {
+        "name": "Special Shawarma",
+        "price": 140.00
+      },
+      {
+        "name": "Shawarma Platter",
+        "price": 170.00
+      },
+      {
+        "name": "Hummus With Pita",
+        "price": 120.00
+      }
+    ],
+    "kati_roll": [
+      {
+        "name": "Veg Cheese Roll",
+        "price": 100.00
+      },
+      {
+        "name": "Paneer Chilly Roll / Chicken",
+        "price": 140.00
+      },
+      {
+        "name": "Chilly Roll",
+        "price": 140.00
+      },
+      {
+        "name": "Paneer Roll",
+        "price": 110.00
+      },
+      {
+        "name": "Egg Chicken Tikka Roll",
+        "price": 150.00
+      },
+      {
+        "name": "Egg Roll",
+        "price": 100.00
+      },
+      {
+        "name": "Peri Peri Mayo Chicken Wrap",
+        "price": 140.00
+      },
+      {
+        "name": "Egg Cheese Roll",
+        "price": 120.00
+      },
+      {
+        "name": "Chicken Roll",
+        "price": 130.00
+      }
+    ],
+    "oriental_meals": [
+      {
+        "name": "Vegetable Fried Rice",
+        "price": 100.00
+      },
+      {
+        "name": "Paneer Fried Rice",
+        "price": 120.00
+      },
+      {
+        "name": "Burnt Garlic Fried Rice",
+        "price": 110.00
+      },
+      {
+        "name": "Veg Hakka Noodles",
+        "price": 100.00
+      },
+      {
+        "name": "Veg Singapore Noodles",
+        "price": 110.00
+      },
+      {
+        "name": "Veg Triple Rice With Gravy",
+        "price": 170.00
+      },
+      {
+        "name": "Chicken Triple Rice With Gravy",
+        "price": 180.00
+      },
+      {
+        "name": "Chicken Fried Rice/Hakka Noodles",
+        "price": 120.00
+      },
+      {
+        "name": "Egg Fried Rice / Hakka Noodles",
+        "price": 110.00
+      }
+    ],
+    "maggi": [
+      {
+        "name": "Plain Maggi",
+        "price": 50.00
+      },
+      {
+        "name": "Veg Maggi",
+        "price": 55.00
+      },
+      {
+        "name": "Corn Maggi",
+        "price": 60.00
+      },
+      {
+        "name": "Egg Maggi / Cheese Maggi",
+        "price": 70.00
+      },
+      {
+        "name": "Chicken & Cheese Maggi",
+        "price": 80.00
+      }
+    ],
+    "pasta_and_more": [
+      {
+        "name": "Pasta In Aarabbiaata Sauce(Red)",
+        "price": 130.00
+      },
+      {
+        "name": "Pasta In Sinful Cheese Sauce(White)",
+        "price": 130.00
+      },
+      {
+        "name": "Pasta Tossed In Basil Pesto(Green)",
+        "price": 130.00
+      },
+      {
+        "name": "Pasta Tossed In Pink Sauce(Pink)",
+        "price": 130.00
+      },
+      {
+        "name": "Garlic Bread",
+        "price": 70.00
+      },
+      {
+        "name":Unstructured("Garlic Bread With Cheese"),
+        "price": 100.00
+      }
+    ],
+    "thin_crust_pizza": [
+      {
+        "name": "Classic Margarita",
+        "price": 140.00
+      },
+      {
+        "name": "Farm House Pizza",
+        "price": 150.00
+      },
+      {
+        "name": "Italiano Pizza",
+        "price": 160.00
+      }
+    ],
+    "mr_fries": [
+      {
+        "name": "Tangy Fries",
+        "price": 70.00
+      },
+      {
+        "name": "French Fries",
+        "price": 70.00
+      },
+      {
+        "name": "Extra Dips",
+        "price": 20.00
+      },
+      {
+        "name": "Extra Cheese",
+        "price": 30.00
+      }
+    ],
+    "chaat_nukkad_1": [
+      {
+        "name": "Bhel Puri / Pani Puri",
+        "price": 50.00
+      },
+      {
+        "name": "Sev Batata Puri",
+        "price": 50.00
+      },
+      {
+        "name": "Samosa Chaat",
+        "price": 70.00
+      },
+      {
+        "name": "Dahi Batata Puri",
+        "price": 70.00
+      },
+      {
+        "name": "Chinese Bhel",
+        "price": 70.00
+      }
+    ],
+    "maharashatrian_and_indian_snacks": [
+      {
+        "name": "Samosa",
+        "price": 15.00
+      },
+      {
+        "name": "Samosa Pav",
+        "price": 20.00
+      },
+      {
+        "name": "Poori Bhaji",
+        "price": 60.00
+      },
+      {
+        "name": "Chole Bhature",
+        "price": 80.00
+      }
+    ],
+    "chaat_nukkad_2": [
+      {
+        "name": "Pav Bhaji",
+        "price": 80.00
+      },
+      {
+        "name": "Paneer Pav Bhaji",
+        "price": 100.00
+      },
+      {
+        "name": "Masala Pav",
+        "price": 70.00
+      },
+      {
+        "name": "Tawa Pulao",
+        "price": 90.00
+      },
+      {
+        "name": "Extra Butter Pav-1 No",
+        "price": 10.00
+      }
+    ]
+  }
+}
